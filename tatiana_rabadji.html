@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f6f1eb">
+<meta name="description" content="Таня — мастер маникюра и педикюра в Тараклии. Опыт более 7 лет. Маникюр, педикюр, наращивание и покрытие.">
+<title>Таня | Маникюр и педикюр в Тараклии</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f6f1eb;--paper:#fffdfa;--paper2:#f0e7df;--ink:#302925;--muted:#81746c;
+  --rose:#b98278;--rose-dark:#98675f;--line:#e7ddd5;--shadow:0 18px 55px rgba(68,48,39,.08);
+  --serif:"Cormorant Garamond",Georgia,serif;--sans:"Manrope",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:88px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.65}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit}
+button{cursor:pointer}
+img{display:block;max-width:100%}
+.wrap{width:min(1160px,calc(100% - 48px));margin:auto}
+.topbar{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid rgba(129,116,108,.16)}
+.brand{display:flex;align-items:center;gap:12px}
+.brand-mark{width:38px;height:38px;border:1px solid var(--rose);border-radius:50%;display:grid;place-items:center;color:var(--rose-dark);font:600 22px var(--serif)}
+.brand-name{font:600 23px var(--serif);letter-spacing:.04em}
+.brand-sub{display:block;font-size:9px;letter-spacing:.19em;text-transform:uppercase;color:var(--muted);margin-top:-4px}
+.nav{display:flex;gap:30px;color:#6f625b;font-size:11px;font-weight:700;letter-spacing:.04em}
+.nav a{transition:color .2s}.nav a:hover{color:var(--rose-dark)}
+.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:1px solid var(--ink);padding:13px 21px;border-radius:3px;font-size:10px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;transition:.25s}
+.nav-cta{padding:11px 17px}.btn-dark{background:var(--ink);color:#fff}.btn-dark:hover{background:var(--rose-dark);border-color:var(--rose-dark);transform:translateY(-2px)}
+.btn-light{border-color:var(--line);background:rgba(255,253,250,.55)}.btn-light:hover{border-color:var(--rose);color:var(--rose-dark)}
+.hero{min-height:650px;display:grid;grid-template-columns:1.03fr .97fr;align-items:center;gap:7%;padding:76px 0 86px}
+.eyebrow{display:flex;align-items:center;gap:12px;color:var(--rose-dark);font-size:10px;font-weight:800;letter-spacing:.2em;text-transform:uppercase}
+.eyebrow:before{content:"";width:32px;height:1px;background:var(--rose)}
+.hero h1{font:500 clamp(54px,6.6vw,88px)/.91 var(--serif);letter-spacing:-.035em;margin:25px 0 22px;max-width:590px}
+.hero h1 em{color:var(--rose);font-weight:400}
+.hero-copy{max-width:450px;color:var(--muted);font-size:13px;line-height:1.9}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.hero-meta{display:flex;gap:28px;margin-top:42px;padding-top:22px;border-top:1px solid var(--line);max-width:460px}
+.meta strong{display:block;font:600 27px var(--serif);line-height:1.1}.meta span{font-size:9px;letter-spacing:.13em;text-transform:uppercase;color:var(--muted)}
+.hero-visual{position:relative;min-height:495px;display:flex;align-items:center;justify-content:center}
+.photo-main{width:78%;height:450px;background:linear-gradient(145deg,#e7d7cc,#c8a99b 55%,#a77d72);border-radius:190px 190px 8px 8px;position:relative;overflow:hidden;box-shadow:var(--shadow)}
+.photo-main:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 30%,rgba(255,255,255,.5),transparent 42%),linear-gradient(145deg,transparent 40%,rgba(75,43,35,.14))}
+.photo-main:after{content:"ФОТО ТАНИ";position:absolute;bottom:26px;left:0;right:0;text-align:center;color:rgba(255,255,255,.8);font-size:9px;letter-spacing:.3em}
+.photo-note{position:absolute;bottom:42px;left:0;background:var(--paper);padding:17px 22px;box-shadow:var(--shadow);max-width:205px}
+.photo-note b{font:500 24px var(--serif);display:block}.photo-note span{font-size:10px;color:var(--muted)}
+.round-stamp{position:absolute;right:2%;top:43px;width:104px;height:104px;border:1px solid rgba(185,130,120,.65);border-radius:50%;display:grid;place-items:center;text-align:center;color:var(--rose-dark);font:500 17px/1.05 var(--serif);transform:rotate(9deg);background:rgba(255,253,250,.55)}
+section{padding:100px 0}
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:42px}
+.kicker{font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--rose-dark);font-weight:800}
+h2{font:500 clamp(42px,5vw,62px)/.95 var(--serif);letter-spacing:-.025em;margin:10px 0 0}
+.section-intro{max-width:330px;color:var(--muted);font-size:12px;line-height:1.8}
+.services{background:var(--paper)}
+.service-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.service-card{border:1px solid var(--line);padding:25px 21px 22px;min-height:265px;display:flex;flex-direction:column;transition:.3s;background:#fffdfa}
+.service-card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#d8b9b0}
+.service-no{font:500 17px var(--serif);color:var(--rose)}
+.service-icon{width:42px;height:42px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;margin:19px 0 13px;color:var(--rose-dark);font-size:18px}
+.service-card h3{font:600 26px/1 var(--serif);margin:0 0 9px}
+.service-card p{color:var(--muted);font-size:11px;line-height:1.7;margin:0 0 17px}
+.service-bottom{margin-top:auto;border-top:1px solid var(--line);padding-top:13px;display:flex;justify-content:space-between;align-items:center}
+.price{font:600 22px var(--serif)}.price small{font:500 9px var(--sans);color:var(--muted)}
+.duration{font-size:9px;color:var(--muted)}
+.service-select{margin-top:15px;border:0;background:none;padding:0;color:var(--rose-dark);font-size:9px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;text-align:left}
+.gallery{background:var(--bg)}
+.filters{display:flex;gap:8px;flex-wrap:wrap}
+.filter{border:1px solid var(--line);background:transparent;color:var(--muted);padding:9px 15px;border-radius:30px;font-size:9px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+.filter.active,.filter:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+.gallery-grid{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:210px;gap:13px}
+.gallery-item{position:relative;overflow:hidden;background:linear-gradient(145deg,#e9ddd4,#c8a99b);border-radius:3px;cursor:pointer;min-height:180px}
+.gallery-item:nth-child(2n){background:linear-gradient(145deg,#e8d8d0,#b98d82)}
+.gallery-item:nth-child(3n){background:linear-gradient(145deg,#e9e1d9,#c3b2a4)}
+.gallery-item:nth-child(4n){background:linear-gradient(145deg,#dfc9bf,#a77d72)}
+.gallery-item.tall{grid-row:span 2}.gallery-item.wide{grid-column:span 2}
+.gallery-item:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 35%,rgba(255,255,255,.48),transparent 54%),linear-gradient(0deg,rgba(48,41,37,.32),transparent 55%)}
+.gallery-item span{position:absolute;left:17px;bottom:14px;color:white;font-size:9px;letter-spacing:.16em;text-transform:uppercase;font-weight:800}
+.gallery-item[hidden]{display:none}
+.gallery-hint{font-size:10px;color:var(--muted);margin-top:17px}
+.trust{background:var(--paper2)}
+.trust-layout{display:grid;grid-template-columns:.9fr 1.1fr;gap:9%;align-items:center}
+.quote-card{background:var(--paper);padding:37px;box-shadow:var(--shadow);position:relative}
+.quote-mark{font:70px/.6 var(--serif);color:var(--rose)}
+.quote-card blockquote{font:italic 27px/1.2 var(--serif);margin:20px 0 22px}
+.quote-card small{font-size:9px;letter-spacing:.15em;text-transform:uppercase;color:var(--muted)}
+.trust-list{display:grid;grid-template-columns:1fr 1fr;gap:27px 30px;margin-top:35px}
+.trust-item{border-top:1px solid #d8c8bd;padding-top:15px}
+.trust-item b{display:block;font:500 25px var(--serif);margin-bottom:4px}
+.trust-item p{font-size:11px;color:var(--muted);margin:0;line-height:1.7}
+.booking{background:#342c28;color:#fff}
+.booking .kicker{color:#d5a69b}.booking h2{color:#fff}
+.booking .section-intro{color:#c2b5ad}
+.booking-layout{display:grid;grid-template-columns:.8fr 1.2fr;gap:10%;align-items:start}
+.contact-details{margin-top:37px;display:grid;gap:22px}
+.contact-row{display:flex;gap:14px;align-items:flex-start}
+.contact-icon{width:37px;height:37px;border:1px solid rgba(255,255,255,.22);border-radius:50%;display:grid;place-items:center;color:#d5a69b;flex:none}
+.contact-row b{display:block;font:500 20px var(--serif)}.contact-row span{font-size:10px;color:#c2b5ad}
+.booking-form{background:var(--paper);color:var(--ink);padding:34px}
+.booking-form h3{font:500 33px var(--serif);margin:0 0 5px}
+.form-note{font-size:10px;color:var(--muted);margin:0 0 23px}
+.field-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+.field{display:grid;gap:7px;margin-bottom:15px}
+.field label{font-size:9px;letter-spacing:.12em;text-transform:uppercase;font-weight:800;color:var(--muted)}
+.field input,.field select{width:100%;height:45px;border:1px solid var(--line);background:#fffdfa;padding:0 12px;color:var(--ink);outline:none;border-radius:2px;font-size:12px}
+.field input:focus,.field select:focus{border-color:var(--rose)}
+.booking-form .btn{width:100%;margin-top:4px}
+.copy-status{min-height:18px;color:var(--rose-dark);font-size:10px;margin:10px 0 0;text-align:center}
+.instagram-link{display:inline-flex;align-items:center;gap:9px;color:#f0c8bd;font-size:11px;font-weight:800;letter-spacing:.08em;margin-top:25px}
+footer{background:#292320;color:#a99c94;padding:22px 0;font-size:9px;letter-spacing:.08em}
+.footer-inner{display:flex;justify-content:space-between;gap:20px}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.reveal.visible{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}*{transition-duration:.01ms!important}}
+@media(max-width:900px){
+ .nav{gap:16px}.hero{gap:3%;min-height:570px}.photo-main{height:390px}.service-grid{grid-template-columns:repeat(2,1fr)}
+ .trust-layout{gap:5%}.gallery-grid{grid-auto-rows:175px}
+}
+@media(max-width:640px){
+ .wrap{width:min(100% - 34px,480px)}.topbar{height:66px}.nav{display:none}.nav-cta{font-size:9px;padding:10px 12px}
+ .brand-mark{width:34px;height:34px}.brand-name{font-size:21px}
+ .hero{display:flex;flex-direction:column;align-items:stretch;padding:56px 0 58px;gap:32px;min-height:0}
+ .hero h1{font-size:clamp(56px,15vw,76px);margin:20px 0 17px}.hero-copy{font-size:12px}
+ .hero-visual{min-height:350px}.photo-main{width:78%;height:340px}.photo-note{bottom:16px;left:-2px;padding:13px 16px}.photo-note b{font-size:21px}
+ .round-stamp{width:82px;height:82px;right:0;top:15px;font-size:14px}
+ .hero-meta{gap:23px;margin-top:30px}.meta strong{font-size:24px}.meta span{font-size:8px}
+ section{padding:70px 0}.section-head{display:block;margin-bottom:29px}.section-intro{margin-top:17px}
+ h2{font-size:48px}.service-grid{grid-template-columns:1fr 1fr;gap:9px}
+ .service-card{padding:18px 14px;min-height:260px}.service-card h3{font-size:23px}.service-icon{margin:15px 0 11px}
+ .price{font-size:20px}.service-card p{font-size:10px}
+ .gallery-grid{grid-template-columns:repeat(2,1fr);grid-auto-rows:155px;gap:9px}
+ .gallery-item.tall{grid-row:span 2}.gallery-item.wide{grid-column:span 2}
+ .filters{gap:6px}.filter{padding:8px 11px;font-size:8px}
+ .trust-layout,.booking-layout{grid-template-columns:1fr;gap:38px}
+ .quote-card{padding:27px}.quote-card blockquote{font-size:25px}
+ .trust-list{gap:20px 15px}.trust-item b{font-size:22px}
+ .booking-form{padding:23px 18px}.booking-form h3{font-size:30px}
+ .field-grid{grid-template-columns:1fr;gap:0}
+ .footer-inner{flex-direction:column;gap:7px}
+}
+@media(max-width:360px){.service-grid{grid-template-columns:1fr}.service-card{min-height:235px}.hero-actions .btn{width:100%}}
+</style>
+</head>
+<body>
+<header class="wrap topbar">
+  <a class="brand" href="#top" aria-label="Таня, главная">
+    <span class="brand-mark">Т</span><span><span class="brand-name">Таня</span><span class="brand-sub">nail artist · Taraclia</span></span>
+  </a>
+  <nav class="nav" aria-label="Основная навигация">
+    <a href="#services">Услуги</a><a href="#works">Работы</a><a href="#about">Обо мне</a><a href="#booking">Контакты</a>
+  </nav>
+  <a class="nav-cta" href="#booking">Записаться <span>↗</span></a>
+</header>
+
+<main id="top">
+  <div class="wrap hero">
+    <div class="hero-content reveal">
+      <div class="eyebrow">Маникюр · педикюр · Taraclia</div>
+      <h1>Красота<br>в каждой<br><em>детали.</em></h1>
+      <p class="hero-copy">Я Таня. Люблю то, что делаю, и делаю то, что люблю. Создаю аккуратный маникюр, комфортный педикюр и ухоженные ногти, которые подходят именно вам.</p>
+      <div class="hero-actions">
+        <a class="btn btn-dark" href="#booking">Записаться <span>↗</span></a>
+        <a class="btn btn-light" href="#services">Услуги и цены</a>
+      </div>
+      <div class="hero-meta">
+        <div class="meta"><strong>7+</strong><span>лет опыта</span></div>
+        <div class="meta"><strong>4</strong><span>направления</span></div>
+        <div class="meta"><strong>♡</strong><span>забота в деталях</span></div>
+      </div>
+    </div>
+    <div class="hero-visual reveal" aria-label="Место для фотографии мастера">
+      <div class="photo-main"></div>
+      <div class="round-stamp">care<br>&<br>beauty</div>
+      <div class="photo-note"><b>Таня</b><span>Ваш мастер красивых рук</span></div>
+    </div>
+  </div>
+
+  <section class="services" id="services">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div><div class="kicker">01 / Что я делаю</div><h2>Услуги и цены</h2></div>
+        <p class="section-intro">Выберите то, что нужно именно сейчас. Стоимость и длительность можно уточнить при записи.</p>
+      </div>
+      <div class="service-grid">
+        <article class="service-card reveal" data-service="Маникюр">
+          <span class="service-no">01</span><div class="service-icon">✧</div>
+          <h3>Маникюр</h3><p>Аккуратная обработка, форма и ухоженный вид ногтей.</p>
+          <div class="service-bottom"><span class="price">от ___ <small>MDL</small></span><span class="duration">60–90 мин</span></div>
+          <button class="service-select" type="button">Выбрать услугу ↗</button>
+        </article>
+        <article class="service-card reveal" data-service="Педикюр">
+          <span class="service-no">02</span><div class="service-icon">♡</div>
+          <h3>Педикюр</h3><p>Бережный уход и ощущение лёгкости и комфорта.</p>
+          <div class="service-bottom"><span class="price">от ___ <small>MDL</small></span><span class="duration">60–90 мин</span></div>
+          <button class="service-select" type="button">Выбрать услугу ↗</button>
+        </article>
+        <article class="service-card reveal" data-service="Наращивание ногтей">
+          <span class="service-no">03</span><div class="service-icon">✳</div>
+          <h3>Наращивание</h3><p>Подходящая длина, гармоничная форма и аккуратный результат.</p>
+          <div class="service-bottom"><span class="price">от ___ <small>MDL</small></span><span class="duration">120–180 мин</span></div>
+          <button class="service-select" type="button">Выбрать услугу ↗</button>
+        </article>
+        <article class="service-card reveal" data-service="Покрытие шеллаком / гелем">
+          <span class="service-no">04</span><div class="service-icon">◌</div>
+          <h3>Шеллак / гель</h3><p>Ровное покрытие в любимом оттенке и с чистым финишем.</p>
+          <div class="service-bottom"><span class="price">от ___ <small>MDL</small></span><span class="duration">90–120 мин</span></div>
+          <button class="service-select" type="button">Выбрать услугу ↗</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="gallery" id="works">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div><div class="kicker">02 / Портфолио</div><h2>Мои работы</h2></div>
+        <div class="filters" role="group" aria-label="Фильтр работ">
+          <button class="filter active" data-filter="all">Все</button><button class="filter" data-filter="manicure">Маникюр</button><button class="filter" data-filter="pedicure">Педикюр</button><button class="filter" data-filter="extension">Наращивание</button>
+        </div>
+      </div>
+      <div class="gallery-grid reveal">
+        <div class="gallery-item tall" data-category="manicure"><span>Маникюр · 01</span></div>
+        <div class="gallery-item" data-category="extension"><span>Наращивание · 02</span></div>
+        <div class="gallery-item" data-category="pedicure"><span>Педикюр · 03</span></div>
+        <div class="gallery-item" data-category="manicure"><span>Чистая обработка · 04</span></div>
+        <div class="gallery-item wide" data-category="extension"><span>Форма и длина · 05</span></div>
+        <div class="gallery-item" data-category="manicure"><span>Дизайн · 06</span></div>
+      </div>
+      <p class="gallery-hint">Здесь можно заменить цветные блоки своими фотографиями работ. Достаточно добавить изображения в разметку вместо фона карточек.</p>
+    </div>
+  </section>
+
+  <section class="trust" id="about">
+    <div class="wrap trust-layout">
+      <div class="quote-card reveal">
+        <div class="quote-mark">“</div>
+        <blockquote>Люблю то, что делаю, делаю то, что люблю.</blockquote>
+        <small>Таня · мастер ногтевого сервиса</small>
+      </div>
+      <div class="reveal">
+        <div class="kicker">03 / Знакомство</div><h2>Красиво.<br>Бережно. С любовью.</h2>
+        <p class="section-intro">Для меня важен не только красивый результат, но и ваше спокойствие во время процедуры. Внимательно отношусь к деталям и пожеланиям каждой клиентки.</p>
+        <div class="trust-list">
+          <div class="trust-item"><b>7+ лет</b><p>Практического опыта в ногтевом сервисе.</p></div>
+          <div class="trust-item"><b>Чистота</b><p>Внимание к аккуратности рабочего места и инструментов.</p></div>
+          <div class="trust-item"><b>Ваш стиль</b><p>Подбор формы и длины с учётом ваших привычек.</p></div>
+          <div class="trust-item"><b>Отзывы</b><p>Мнение клиенток можно посмотреть в актуальном профиля.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="booking" id="booking">
+    <div class="wrap booking-layout">
+      <div class="reveal">
+        <div class="kicker">04 / Буду рада знакомству</div><h2>Время для<br>себя.</h2>
+        <p class="section-intro">Напишите мне в Instagram, чтобы уточнить свободное время и детали процедуры.</p>
+        <div class="contact-details">
+          <div class="contact-row"><span class="contact-icon">⌖</span><div><b>Тараклия</b><span>Молдова</span></div></div>
+          <div class="contact-row"><span class="contact-icon">◎</span><div><b>@tatiana_rabadji</b><span>Instagram · запись в Direct</span></div></div>
+        </div>
+        <a class="instagram-link" href="https://www.instagram.com/tatiana_rabadji/" target="_blank" rel="noopener noreferrer">Открыть Instagram <span>↗</span></a>
+      </div>
+      <form class="booking-form reveal" id="bookingForm">
+        <h3>Быстрая запись</h3>
+        <p class="form-note">Заполните детали, и я подготовлю сообщение для Direct.</p>
+        <div class="field">
+          <label for="service">Какая услуга вам нужна?</label>
+          <select id="service" required>
+            <option value="">Выберите услугу</option><option>Маникюр</option><option>Педикюр</option><option>Наращивание ногтей</option><option>Покрытие шеллаком / гелем</option><option>Хочу уточнить</option>
+          </select>
+        </div>
+        <div class="field-grid">
+          <div class="field"><label for="day">Желаемый день</label><input id="day" type="text" placeholder="Например, пятница"></div>
+          <div class="field"><label for="time">Удобное время</label><input id="time" type="text" placeholder="Например, после 15:00"></div>
+        </div>
+        <div class="field"><label for="clientName">Ваше имя</label><input id="clientName" type="text" placeholder="Как к вам обращаться?"></div>
+        <button class="btn btn-dark" type="submit">Скопировать сообщение <span>↗</span></button>
+        <p class="copy-status" id="copyStatus" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap footer-inner"><span>© <span id="year"></span> ТАНЯ · NAIL ARTIST</span><span>Тараклия, Молдова · @tatiana_rabadji</span></div></footer>
+
+<script>
+(() => {
+  const instagram = 'https://www.instagram.com/tatiana_rabadji/';
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Плавное появление блоков при прокрутке с поддержкой уменьшения анимации.
+  const revealItems = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    revealItems.forEach(item => observer.observe(item));
+  } else {
+    revealItems.forEach(item => item.classList.add('visible'));
+  }
+
+  // Фильтр портфолио.
+  const filters = document.querySelectorAll('.filter');
+  const galleryItems = document.querySelectorAll('.gallery-item');
+  filters.forEach(button => button.addEventListener('click', () => {
+    filters.forEach(item => item.classList.toggle('active', item === button));
+    const category = button.dataset.filter;
+    galleryItems.forEach(item => {
+      item.hidden = category !== 'all' && item.dataset.category !== category;
+    });
+  }));
+
+  // Кнопки в карточках услуг автоматически выбирают услугу в форме записи.
+  document.querySelectorAll('.service-select').forEach(button => {
+    button.addEventListener('click', () => {
+      const service = button.closest('.service-card').dataset.service;
+      const select = document.getElementById('service');
+      const option = [...select.options].find(item => item.text === service);
+      if (option) select.value = option.value;
+      document.getElementById('booking').scrollIntoView({ behavior: 'smooth' });
+    });
+  });
+
+  // Генерация сообщения. Ссылка на Instagram открывается отдельно, копирование не требует API.
+  document.getElementById('bookingForm').addEventListener('submit', async event => {
+    event.preventDefault();
+    const service = document.getElementById('service').value;
+    const day = document.getElementById('day').value.trim() || 'не определилась';
+    const time = document.getElementById('time').value.trim() || 'по договорённости';
+    const name = document.getElementById('clientName').value.trim() || 'не указано';
+    const message = `Здравствуйте, Таня! Хочу записаться.\nУслуга: ${service}.\nЖелаемый день: ${day}.\nУдобное время: ${time}.\nМеня зовут: ${name}.`;
+    const status = document.getElementById('copyStatus');
+    try {
+      await navigator.clipboard.writeText(message);
+      status.textContent = 'Текст скопирован. Откройте Instagram и отправьте его в Direct.';
+    } catch {
+      const helper = document.createElement('textarea');
+      helper.value = message;
+      helper.style.position = 'fixed'; helper.style.opacity = '0';
+      document.body.appendChild(helper); helper.select();
+      const copied = document.execCommand('copy');
+      helper.remove();
+      status.textContent = copied
+        ? 'Текст скопирован. Откройте Instagram и отправьте его в Direct.'
+        : 'Не удалось скопировать автоматически. Попробуйте ещё раз или напишите в Instagram.';
+    }
+    if (!status.textContent.startsWith('Не удалось')) {
+      const link = document.createElement('a');
+      link.href = instagram; link.target = '_blank'; link.rel = 'noopener noreferrer';
+      link.click();
+    }
+  });
+})();
+</script>
+</body>
+</html>
